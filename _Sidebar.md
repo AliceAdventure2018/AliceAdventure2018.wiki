@@ -1,13 +1,13 @@
 # Home
 
 # Editor
-## Model
-## View
-## Controller
+* Model
+* View
+* Controller
 
 # Compiler
-## json file
-## parse and debug
-## compile
+* json file
+* parse and debug
+* compile
 
 # Engine
