@@ -6,8 +6,8 @@
 * Controller
 
 # Compiler
-* json file
-* parse and debug
-* compile
+* JSON file
+* Parse and debug
+* Compile
 
 # Engine
