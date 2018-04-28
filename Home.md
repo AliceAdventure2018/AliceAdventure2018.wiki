@@ -4,4 +4,4 @@ AliceAdventure2018 is a 2D game engine designed specifically for creating drag-a
 
 
 # Developer Manual
-For information about the technical details about app, please checkout Developer Manual. This software includes three parts: _Editor_, _Compiler_ and_ Engine_. The _Editor_ focus on the front-end (UI, data models ....), The _Compiler_ takes care of debugging, parse the saved JSON project file and compile to a readable and runable JS. The _Engine_ is based on PIXI.js, but we wrap it up to make more subroutines. The compiled game.js file relies on the engine API.
+For information about the technical details about app, please checkout Developer Manual. This software includes three parts: _Editor_, _Compiler_ and _Engine_. The _Editor_ focus on the front-end (UI, data models ....), The _Compiler_ takes care of debugging, parse the saved JSON project file and compile to a readable and runable JS. The _Engine_ is based on PIXI.js, but we wrap it up to make more subroutines. The compiled game.js file relies on the engine API.
