@@ -1,6 +1,6 @@
-# Home
+# [Home](https://github.com/AliceAdventure2018/AliceAdventure2018/wiki/Hoe)
 
-# Editor
+# [Editor](https://github.com/AliceAdventure2018/AliceAdventure2018/wiki/Editor)
 * Model
 * View
 * Controller
