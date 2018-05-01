@@ -1,9 +1,9 @@
 # [Home](https://github.com/AliceAdventure2018/AliceAdventure2018/wiki/Hoe)
 
 # [Editor](https://github.com/AliceAdventure2018/AliceAdventure2018/wiki/Editor)
-* Model
-* View
-* Controller
+* [Model](https://github.com/AliceAdventure2018/AliceAdventure2018/wiki/Editor-Model)
+* [View](https://github.com/AliceAdventure2018/AliceAdventure2018/wiki/Editor-View)
+* [Controller](https://github.com/AliceAdventure2018/AliceAdventure2018/wiki/Editor-Controller)
 
 # [Compiler](https://github.com/AliceAdventure2018/AliceAdventure2018/wiki/Compiler)
 * [JSON file](https://github.com/AliceAdventure2018/AliceAdventure2018/wiki/JSON-File-Format)
