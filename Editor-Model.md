@@ -11,4 +11,4 @@ The `Model` refers to the data structure behind the editor UI, relevant to opera
 ## * `IReaction` class
 ## * `Sound` class
 ## * `File` class
-## * 'Menu` class (obsolete)
+## * `Menu` class (obsolete)
