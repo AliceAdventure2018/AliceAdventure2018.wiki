@@ -18,6 +18,12 @@ A list of possible verbs is as follows:
 
 The New Game Wizard should serve the purpose of guiding the student _to design a game_ instead of trying to teach how to use the tool itself - the latter task should be completed by tutorial videos, manuals, or sessions that teachers conduct.
 
+### High Concept
 
+As a student, I will be guided through the first steps of building a game - Where does it take place? What and who are involved? How does the game end?
 
-# Things to Keep in Mind
+# Good Practices for the teamwork:
+
+1. Brief each meeting participants 24 hours before the meeting on what the meeting will be about. So that they will come prepared and with enough feedback.
+
+2. Have one person be responsible for "overall goal" - so that all teammates, when have a design decision to make, have someone to go to and check if it aligns with the overall design goal.
