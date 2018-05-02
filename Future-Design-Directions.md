@@ -8,7 +8,6 @@ We think it is good to make the tool more natural language-like. Like in the fol
 
 A basic prototype looks like the following video:
 
-
-
+[Prototype Video](https://youtu.be/aA6cqN4EzjA)
 
 # Things to Keep in Mind
