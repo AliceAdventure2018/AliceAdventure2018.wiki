@@ -57,3 +57,4 @@ Can directly lay out the map in Scene editor
 **Dependency Chart**
 Encourage students to draw outside the tool
 
+![](http://i63.tinypic.com/294t14x.jpg)
