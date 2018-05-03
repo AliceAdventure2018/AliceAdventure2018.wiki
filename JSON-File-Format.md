@@ -48,7 +48,7 @@ InteractionList is a list of interactions, which is composed of:
 
 ## Settings
 Settings are the game settings which specifies the following properties:
-* **resWidth**  **resHeight**: [number] The resolution width and height for the game canvas. The available resolution choices are 1600 x 1200, 1280 x 960, 800 x 600, 640 x 480. The default setting is 1280 x 960.
+* **resWidth**,  **resHeight**: [number] The resolution width and height for the game canvas. The available resolution choices are 1600 x 1200, 1280 x 960, 800 x 600, 640 x 480. The default setting is 1280 x 960.
 
 * **inventoryGridNum**: [number] the size of the inventory.
 
@@ -60,6 +60,8 @@ Settings are the game settings which specifies the following properties:
 The project data for the front end.
 * **idCounter**: [number] the current (last) id this project is using. The id is always accumulating even if the user deletes an object / scene / interaction.
 
-* **viewWidth** **viewHeight**: the width and the height of the canvas in the editor. So the actual positionin the game.js file should be 
+* **viewWidth**, **viewHeight**: the width and the height of the canvas in the editor. So the actual positionin the game.js file should be
+ 
        * x = saved_x * resWidth / viewWdith;
+
        * y = saved_y * resHeight / viewHeight;
