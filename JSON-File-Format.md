@@ -97,20 +97,20 @@ Condition specifies if-statements within the interaction. It contains two parame
 ## Reaction
 Reaction is the reponse action to the event and condition. It contains two parameters: **type** and **arg**, which is different for each type.
 
-         type      name             input                template
-	-----------------------------------------------------------------------------------
-	   0     set state        [stateID, bool]       change (state of this ID) to (bool)
-	   1   transit to scene   [sceneID]             transite to scene of this ID
-	   2   put into inventory [objID]               put object of this ID INTO inventory
-	   3   remove outof inv   [objID]               remove object of this ID OUT OF inventory
-	   4   make visible       [objID]               make object visible
-	   5   make invisible     [objID]               make object invisible
-	   6   make interactive   [objID]               make object of this ID interactive
-	   7   make UNinteractive [objID]               make object of this ID UNinteractive
-	   8   show message box   [string]              show message box 
-	   9   play music         [soundID, bool]       play music of this ID, and loop it if bool is true
-	  10   show inventory     []                    show inventory
-	  11   hide inventory     []                    show inventory
-          12   moveObjToScene	  [obj, sceneIndex]     move object # to scene # 
-	  13   setObjLocation	  [obj, x, y]	        move object # to (x, y)
-	  14   stop music         [soundID]             stop playing sound of this ID
+      type      name             args                template
+-----------------------------------------------------------------------------------
+      0     set state         [stateID, bool]       change (state of this ID) to (bool)
+      1   transit to scene    [sceneID]             transite to scene of this ID
+      2   put into inventory  [objID]               put object of this ID INTO inventory
+      3   remove out of inv   [objID]               remove object of this ID OUT OF inventory
+      4   make visible        [objID]               make object visible
+      5   make invisible      [objID]               make object invisible
+      6   make interactive    [objID]               make object of this ID interactive
+      7   make UNinteractive  [objID]               make object of this ID UNinteractive
+      8   show message box    [string]              show message box 
+      9   play music          [soundID, bool]       play music of this ID, and loop it if bool is true
+     10   show inventory      []                    show inventory
+     11   hide inventory      []                    show inventory
+     12   moveObjToScene      [obj, sceneID]        move object # to scene # 
+     13   setObjLocation      [obj, x, y]	    move object # to (x, y)
+     14   stop music          [soundID]             stop playing sound of this ID
