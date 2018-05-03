@@ -62,6 +62,5 @@ The project data for the front end.
 
 * **viewWidth**, **viewHeight**: the width and the height of the canvas in the editor. So the actual positionin the game.js file should be
  
-       * x = saved_x * resWidth / viewWdith;
-
-       * y = saved_y * resHeight / viewHeight;
+       ` x = saved_x * resWidth / viewWdith;`
+       `y = saved_y * resHeight / viewHeight;`
