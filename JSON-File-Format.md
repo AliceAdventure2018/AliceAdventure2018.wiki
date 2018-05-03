@@ -64,3 +64,18 @@ The project data for the front end.
 
         x = saved_x * resWidth / viewWdith;
         y = saved_y * resHeight / viewHeight;
+
+
+## Event
+Event is a the trigger action for an interaction. It contains two parameters: **type** and **arg**, which is different for each type.
+
+
+ 	// type     name          args_num        template
+	//-----------------------------------------------------------
+	// 0       Click on A        1           # is clicked on
+	// 1       Use A on B        2           # is used on #
+	// 2(depreciated)Observe A   1           # is observed
+	// 3     Combine A with B    2           # is combined with # 
+	// 4     State A -> B        2           when state A is changed to B 
+	// 5     Scene -> #          1           when scene transit to #
+	//------------------------------------------------------------
