@@ -108,7 +108,7 @@ Reaction is the reponse action to the event and condition. It contains two param
       6   make interactive    [objID]               make object of this ID interactive
       7   make UNinteractive  [objID]               make object of this ID UNinteractive
       8   show message box    [string]              show message box 
-      9   play music          [soundID, bool]       play music of this ID, and loop it if bool is true
+      9   play music          [soundID, bool]       play music of this ID, and loop if bool
      10   show inventory      []                    show inventory
      11   hide inventory      []                    show inventory
      12   moveObjToScene      [obj, sceneID]        move object # to scene # 
