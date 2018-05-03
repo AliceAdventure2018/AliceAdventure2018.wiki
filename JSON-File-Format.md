@@ -112,5 +112,5 @@ Reaction is the reponse action to the event and condition. It contains two param
      10   show inventory      []                    show inventory
      11   hide inventory      []                    show inventory
      12   moveObjToScene      [obj, sceneID]        move object # to scene # 
-     13   setObjLocation      [obj, x, y]	    move object # to (x, y)
+     13   setObjLocation      [obj, x, y]	         move object # to (x, y)
      14   stop music          [soundID]             stop playing sound of this ID
