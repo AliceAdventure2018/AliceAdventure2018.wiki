@@ -47,8 +47,7 @@ InteractionList is a list of interactions, which is composed of:
 
 The logic structure for an interaction is:
 
-
-` When this action takes place:
+    When this action takes place:
        
        if satisfies this condition:
              
