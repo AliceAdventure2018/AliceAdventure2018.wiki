@@ -49,8 +49,10 @@ The logic structure for an interaction is:
 
 
 ` When this action takes place:`
-       `if satisfies this condition:`
-              `Do this reaction.`
+       
+`if satisfies this condition:`
+             
+ `Do this reaction.`
 
 
 ## Settings
