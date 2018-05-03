@@ -18,11 +18,21 @@ the name that user give to it.
 ObjectList is a list of object properties.
 ### Object
 In AliceAdventure, each object must have following properties:
-* **ID**:     [number] the unique id of this object.
-* **name**:   [string] the name of this object.
-* **src**:    [path] the path of the texture this object is using.
-* **pos**:    [{number, number}] the position of this object on the canvas. The default setting is the center of the canvas.
-* **anchor**: [{number, number}] The anchor sets the origin point of the texture. The default setting is {0.5,0.5} means the texture's origin is centered. Setting the anchor to 1,1 would mean the texture's origin point will be the bottom right corner.
+* **ID**:     [number] 
+
+the unique id of this object.
+* **name**:   [string]
+
+ the name of this object.
+* **src**:    [path] 
+
+the path of the texture this object is using.
+* **pos**:    [{number, number}] 
+
+the position of this object on the canvas. The default setting is the center of the canvas.
+* **anchor**: [{number, number}] 
+
+The anchor sets the origin point of the texture. The default setting is {0.5,0.5} means the texture's origin is centered. Setting the anchor to 1,1 would mean the texture's origin point will be the bottom right corner.
 * **scale**:   [{number, number}] The scale factor of this object. The default setting is {0.5, 0.5}.
 * **clickable**： [boolean] True if this object can react to mouse-click.
 * **draggable**: [boolean] True if this object can react to mouse dragging from one position on the screen to another.
