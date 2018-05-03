@@ -4,36 +4,62 @@ JSON file is the standard format for AliceAdventure to save/load project data. I
 
 ## SceneList
 SceneList is a list of scenes that are added to the game.
-* **ID**: [number] 
-
-the unique id of this scene.
+* **ID**: [number] the unique id of this scene.
 
 
-* **name**: [string] 
-
-the name that user give to it.
+* **name**: [string] the name that user give to it.
 
 
 ## ObjectList
-ObjectList is a list of object properties.
-### Object
-In AliceAdventure, each object must have following properties:
-* **ID**:     [number] 
+ObjectList is a list of object properties.In AliceAdventure, each object must have following properties:
+* **ID**:     [number] the unique id of this object.
 
-the unique id of this object.
-* **name**:   [string]
+* **name**:   [string]the name of this object.
 
- the name of this object.
-* **src**:    [path] 
+* **src**:    [path] the path of the texture this object is using.
 
-the path of the texture this object is using.
-* **pos**:    [{number, number}] 
+* **pos**:    [{number, number}] the position of this object on the canvas. The default setting is the center of the canvas.
 
-the position of this object on the canvas. The default setting is the center of the canvas.
-* **anchor**: [{number, number}] 
+* **anchor**: [{number, number}] The anchor sets the origin point of the texture. The default setting is {0.5,0.5} means the texture's origin is centered. Setting the anchor to 1,1 would mean the texture's origin point will be the bottom right corner.
 
-The anchor sets the origin point of the texture. The default setting is {0.5,0.5} means the texture's origin is centered. Setting the anchor to 1,1 would mean the texture's origin point will be the bottom right corner.
-* **scale**:   [{number, number}] The scale factor of this object. The default setting is {0.5, 0.5}.
+* **scale**:   [{number, number}]The scale factor of this object. The default setting is {0.5, 0.5}.
+
 * **clickable**： [boolean] True if this object can react to mouse-click.
+
 * **draggable**: [boolean] True if this object can react to mouse dragging from one position on the screen to another.
+
 * **bindScene**: [number] The id of the scene that this object belongs to.  
+
+
+## InteractionList
+InteractionList is a list of interactions, which is composed of:
+* **id**: [number] the unique id of this interaction
+
+* **title**: [string] the name of this interaction.
+
+* **event**: [{type, args}] the event that triggers this reaction. The details about event types, arguments and functionalities will be explained later this page.
+
+* **conditionList**: [{..}] the list of conditions in this interaction. The relationship between each condition is **AND**. The details will be explained later this page.
+
+* **reactionList**: [{..}] the list of reactions in this interaction. Those reactions will be executed in order.
+
+* **max**: [boolean] whether this interaction box window is maximized.
+
+
+## Settings
+Settings are the game settings which specifies the following properties:
+* **resWidth**  **resHeight**: [number] The resolution width and height for the game canvas. The available resolution choices are 1600 x 1200, 1280 x 960, 800 x 600, 640 x 480. The default setting is 1280 x 960.
+
+* **inventoryGridNum**: [number] the size of the inventory.
+
+* **startScene**: [number] the id of the initial scene of the game.
+
+* **projectName**: [string] the name of this game.
+
+## ProjectData
+The project data for the front end.
+* **idCounter**: [number] the current (last) id this project is using. The id is always accumulating even if the user deletes an object / scene / interaction.
+
+* **viewWidth** **viewHeight**: the width and the height of the canvas in the editor. So the actual positionin the game.js file should be 
+       * x = saved_x * resWidth / viewWdith;
+       * y = saved_y * resHeight / viewHeight;
