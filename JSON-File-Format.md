@@ -39,7 +39,7 @@ InteractionList is a list of interactions, which is composed of:
 
 * **event**: [{type, args}] the event that triggers this reaction. The details about event types, arguments and functionalities will be explained later this page.
 
-* **conditionList**: [{..}] the list of conditions in this interaction. The relationship between each condition is **AND**. The details will be explained later this page.
+* **conditionList**: [{..}] the list of conditions in this interaction. The relationship between each condition is `&&`. The details will be explained later this page.
 
 * **reactionList**: [{..}] the list of reactions in this interaction. Those reactions will be executed in order.
 
@@ -48,7 +48,7 @@ InteractionList is a list of interactions, which is composed of:
 
 ## Settings
 Settings are the game settings which specifies the following properties:
-* **resWidth**,  **resHeight**: [number] The resolution width and height for the game canvas. The available resolution choices are 1600 x 1200, 1280 x 960, 800 x 600, 640 x 480. The default setting is 1280 x 960.
+* **resWidth**,  **resHeight**: [number] The resolution width and height for the game canvas. The available resolution choices are 1600 x 1200, 1280 x 960, 800 x 600, 640 x 480. The **default setting** is 1280 x 960.
 
 * **inventoryGridNum**: [number] the size of the inventory.
 
