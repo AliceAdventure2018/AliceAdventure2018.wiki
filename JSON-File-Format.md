@@ -61,5 +61,6 @@ The project data for the front end.
 * **idCounter**: [number] the current (last) id this project is using. The id is always accumulating even if the user deletes an object / scene / interaction.
 
 * **viewWidth**, **viewHeight**: the width and the height of the canvas in the editor. So the actual positionin the game.js file should be
+
 ` x = saved_x * resWidth / viewWdith;`
 `y = saved_y * resHeight / viewHeight;`
