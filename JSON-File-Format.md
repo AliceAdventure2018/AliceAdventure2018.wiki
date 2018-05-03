@@ -50,17 +50,17 @@ InteractionList is a list of interactions, which is composed of:
 Settings are the game settings which specifies the following properties:
 * **resWidth**,  **resHeight**: [number] The resolution width and height for the game canvas. The available resolution choices are 1600 x 1200, 1280 x 960, 800 x 600, 640 x 480. The **default setting** is 1280 x 960.
 
-* **inventoryGridNum**: [number] the size of the inventory.
+* **inventoryGridNum**: `[number]` the size of the inventory.
 
-* **startScene**: [number] the id of the initial scene of the game.
+* **startScene**: `[number]` the id of the initial scene of the game.
 
-* **projectName**: [string] the name of this game.
+* **projectName**: `[string]` the name of this game.
 
 ## ProjectData
 The project data for the front end.
-* **idCounter**: [number] the current (last) id this project is using. The id is always accumulating even if the user deletes an object / scene / interaction.
+* **idCounter**: `[number]` the current (last) id this project is using. The id is always accumulating even if the user deletes an object / scene / interaction.
 
-* **viewWidth**, **viewHeight**: [number] the width and the height of the canvas in the editor. So the actual positionin the game.js file should be
+* **viewWidth**, **viewHeight**: `[number]` the width and the height of the canvas in the editor. So the actual positionin the game.js file should be
 
         x = saved_x * resWidth / viewWdith;
         y = saved_y * resHeight / viewHeight;
@@ -72,8 +72,8 @@ Event is a the trigger action for an interaction. It contains two parameters: **
 
  	// type     name          args_num        template
 	//-----------------------------------------------------------
-	// 0       Click on A        1           # is clicked on
-	// 1       Use A on B        2           # is used on #
+	// 0     Click on A          1           # is clicked on
+	// 1     Use A on B          2           # is used on #
 	// 2(depreciated)Observe A   1           # is observed
 	// 3     Combine A with B    2           # is combined with # 
 	// 4     State A -> B        2           when state A is changed to B 
