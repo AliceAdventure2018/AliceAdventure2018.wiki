@@ -98,7 +98,7 @@ Condition specifies if-statements within the interaction. It contains two parame
 Reaction is the reponse action to the event and condition. It contains two parameters: **type** and **arg**, which is different for each type.
 
       type      name             args                template
------------------------------------------------------------------------------------
+     -----------------------------------------------------------------------------------
       0     set state         [stateID, bool]       change (state of this ID) to (bool)
       1   transit to scene    [sceneID]             transite to scene of this ID
       2   put into inventory  [objID]               put object of this ID INTO inventory
