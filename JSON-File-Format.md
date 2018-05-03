@@ -5,10 +5,14 @@ JSON file is the standard format for AliceAdventure to save/load project data. I
 ## SceneList
 SceneList is a list of scenes that are added to the game.
 * **ID**: [number] 
+
 the unique id of this scene.
 
+
 * **name**: [string] 
+
 the name that user give to it.
+
 
 ## ObjectList
 ObjectList is a list of object properties.
