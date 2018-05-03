@@ -45,6 +45,12 @@ InteractionList is a list of interactions, which is composed of:
 
 * **max**: `[boolean]` whether this interaction box window is maximized.
 
+The logic structure for an interaction is:
+
+ When this action takes place:
+       if satisfies this condition:
+              Do this reaction.
+
 
 ## Settings
 Settings are the game settings which specifies the following properties:
@@ -67,15 +73,25 @@ The project data for the front end.
 
 
 ## Event
-Event is a the trigger action for an interaction. It contains two parameters: **type** and **arg**, which is different for each type.
+Event is the trigger action for an interaction. It contains two parameters: **type** and **arg**, which is different for each type.
 
 
- 	/ type     name          args_num        template
-	/-----------------------------------------------------------
-	/ 0     Click on A          1           # is clicked on
-	/ 1     Use A on B          2           # is used on #
-	/ 2(depreciated)Observe A   1           # is observed
-	/ 3     Combine A with B    2           # is combined with # 
-	/ 4     State A -> B        2           when state A is changed to B 
-	/ 5     Scene -> #          1           when scene transit to #
-	/------------------------------------------------------------
+ 	 type     name          args_num        template
+	-----------------------------------------------------------
+	 0     Click on A          1           # is clicked on
+	 1     Use A on B          2           # is used on #
+	 2(depreciated)Observe A   1           # is observed
+	 3     Combine A with B    2           # is combined with # 
+	 4     State A -> B        2           when state A is changed to B 
+	 5     Scene -> #          1           when scene transit to #
+	------------------------------------------------------------
+
+## Condition
+Condition specifies if-statements within the interaction. It contains two parameters:
+* **id** `[number]` the id of the global states, which should be the left-hand side of the equation.
+
+* **value** `[boolean]` the right-hand side of the equation
+
+
+## Reaction
+Reaction is the reponse action to the event and condition.
