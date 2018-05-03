@@ -4,51 +4,51 @@ JSON file is the standard format for AliceAdventure to save/load project data. I
 
 ## SceneList
 SceneList is a list of scenes that are added to the game.
-* **ID**: [number] the unique id of this scene.
+* **ID**: `[number]` the unique id of this scene.
 
 
-* **name**: [string] the name that user give to it.
+* **name**: `[string]` the name that user give to it.
 
 
 ## ObjectList
 ObjectList is a list of object properties.In AliceAdventure, each object must have following properties:
-* **ID**:     [number] the unique id of this object.
+* **ID**:     `[number]` the unique id of this object.
 
-* **name**:   [string]the name of this object.
+* **name**:   `[string]` the name of this object.
 
-* **src**:    [path] the path of the texture this object is using.
+* **src**:    `[path]` the path of the texture this object is using.
 
-* **pos**:    [{number, number}] the position of this object on the canvas. The default setting is the center of the canvas.
+* **pos**:    `[{number, number}]` the position of this object on the canvas. The default setting is the center of the canvas.
 
-* **anchor**: [{number, number}] The anchor sets the origin point of the texture. The default setting is {0.5,0.5} means the texture's origin is centered. Setting the anchor to 1,1 would mean the texture's origin point will be the bottom right corner.
+* **anchor**: `[{number, number}]` The anchor sets the origin point of the texture. The default setting is {0.5,0.5} means the texture's origin is centered. Setting the anchor to 1,1 would mean the texture's origin point will be the bottom right corner.
 
-* **scale**:   [{number, number}]The scale factor of this object. The default setting is {0.5, 0.5}.
+* **scale**:   `[{number, number}]` The scale factor of this object. The default setting is {0.5, 0.5}.
 
-* **clickable**： [boolean] True if this object can react to mouse-click.
+* **clickable**： `[boolean]` True if this object can react to mouse-click.
 
-* **draggable**: [boolean] True if this object can react to mouse dragging from one position on the screen to another.
+* **draggable**: `[boolean]` True if this object can react to mouse dragging from one position on the screen to another.
 
-* **bindScene**: [number] The id of the scene that this object belongs to.  
+* **bindScene**: `[number]` The id of the scene that this object belongs to.  
 
 
 ## InteractionList
 InteractionList is a list of interactions, which is composed of:
-* **id**: [number] the unique id of this interaction
+* **id**: `[number]` the unique id of this interaction
 
-* **title**: [string] the name of this interaction.
+* **title**: `[string]` the name of this interaction.
 
-* **event**: [{type, args}] the event that triggers this reaction. The details about event types, arguments and functionalities will be explained later this page.
+* **event**: `[{type, args}]` the event that triggers this reaction. The details about event types, arguments and functionalities will be explained later this page.
 
-* **conditionList**: [{..}] the list of conditions in this interaction. The relationship between each condition is `&&`. The details will be explained later this page.
+* **conditionList**: `[{..}]` the list of conditions in this interaction. The relationship between each condition is `&&`. The details will be explained later this page.
 
-* **reactionList**: [{..}] the list of reactions in this interaction. Those reactions will be executed in order.
+* **reactionList**: `[{..}]` the list of reactions in this interaction. Those reactions will be executed in order.
 
-* **max**: [boolean] whether this interaction box window is maximized.
+* **max**: `[boolean]` whether this interaction box window is maximized.
 
 
 ## Settings
 Settings are the game settings which specifies the following properties:
-* **resWidth**,  **resHeight**: [number] The resolution width and height for the game canvas. The available resolution choices are 1600 x 1200, 1280 x 960, 800 x 600, 640 x 480. The **default setting** is 1280 x 960.
+* **resWidth**,  **resHeight**: `[number]` The resolution width and height for the game canvas. The available resolution choices are 1600 x 1200, 1280 x 960, 800 x 600, 640 x 480. The **default setting** is 1280 x 960.
 
 * **inventoryGridNum**: `[number]` the size of the inventory.
 
@@ -70,12 +70,12 @@ The project data for the front end.
 Event is a the trigger action for an interaction. It contains two parameters: **type** and **arg**, which is different for each type.
 
 
- 	// type     name          args_num        template
-	//-----------------------------------------------------------
-	// 0     Click on A          1           # is clicked on
-	// 1     Use A on B          2           # is used on #
-	// 2(depreciated)Observe A   1           # is observed
-	// 3     Combine A with B    2           # is combined with # 
-	// 4     State A -> B        2           when state A is changed to B 
-	// 5     Scene -> #          1           when scene transit to #
-	//------------------------------------------------------------
+ 	/ type     name          args_num        template
+	/-----------------------------------------------------------
+	/ 0     Click on A          1           # is clicked on
+	/ 1     Use A on B          2           # is used on #
+	/ 2(depreciated)Observe A   1           # is observed
+	/ 3     Combine A with B    2           # is combined with # 
+	/ 4     State A -> B        2           when state A is changed to B 
+	/ 5     Scene -> #          1           when scene transit to #
+	/------------------------------------------------------------
