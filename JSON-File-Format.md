@@ -48,8 +48,9 @@ InteractionList is a list of interactions, which is composed of:
 The logic structure for an interaction is:
 
     When this action takes place:
-         if satisfies this condition:
-                  Do this reaction.
+         if satisfies condition && condition_1 && ...:
+                  Do reaction.
+                  Do reaction_1 ....
 
 
 ## Settings
