@@ -8,14 +8,15 @@ An instance stores all data related to a project. Only one instance is allowed t
 * `GameProperties.instance` reference to the only instance of `GameProperties`. `null` if no project is loaded. 
 * `GameProperties.ProjectLoaded()` return if project is loaded.
 * `GameProperties.SetViewSize(width, height)` store the data of scene view size which will be used to calculate canvas scalar when compiling. 
-* `GameProperties.GetSceneById(id)` return the scene in sceneList according to the id. Return null if no scene matches the id. 
+* `GameProperties.GetSceneById(id)` return the scene in `sceneList` according to the id. Return `null` if no scene matches the id. 
+* `GameProperties.GetSceneObjectById(id)` return the object in `objectList` according to the id. Return `null` if no object matches the id. 
 ### Variables
 * `this.sceneList` = `[]` reference to all the instances for `Scene` class
 * `this.objectList` = `[]` reference to all the instances for `SceneObject` class
 * `this.interactionList` = `[]` reference to all the instances for `Interaction` class
-* `this.stateList` = `[]`
-* `this.soundList` = `[]`
-* `this.imageList` = `[]`
+* `this.stateList` = `[]` reference to all the instances for `State` class
+* `this.soundList` = `[]` reference to all the instances for `Sound` class
+* `this.imageList` = `[]` reference to all the instances for `Image` class
 * `this.settings` = `{resWidth, resHeight, inventoryGridNum, startScene, projectName}` user settings related to the building of project
 
 `resWidth`: `number` indicates the width of resolution of the built game. 
