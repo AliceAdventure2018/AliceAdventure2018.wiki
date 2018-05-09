@@ -6,11 +6,11 @@
 
 2. When going through the project data, if any syntax, semantic, and invalid-path error occurs, `Compiler` will stop parsing immediately and report the error to front-end. Errors include:
 
-* Setting error: the number of grim in the inventory must be larger than or equal to 5.
+  * Setting error: the number of grim in the inventory must be larger than or equal to 5.
 
-* Invalid-path error: 
-   1. File path does not exist.
-   2. The file extension does not match jpg/jpeg/png for images or wav/mp3 for audio.
+  * Invalid-path error: 
+    1. File path does not exist.
+    2. The file extension does not match jpg/jpeg/png for images or wav/mp3 for audio.
 
 * Syntax error: Since the front-end uses block-based coding, we generally don't need to worry about syntax error. However, there still is the null error we need to take care. When the user leaves the any interaction box empty, the JSON file will write null for that value. For example, the reported error  will be
 
