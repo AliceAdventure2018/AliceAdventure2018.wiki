@@ -6,9 +6,9 @@
 
 2. When going through the project data, if any syntax, semantic, and invalid-path error occurs, `Compiler` will stop parsing immediately and report the error to front-end. Errors include:
 
-  * Setting error: the number of grim in the inventory must be larger than or equal to 5.
+* Setting error: the number of grim in the inventory must be larger than or equal to 5.
 
-  * Invalid-path error: 
+* Invalid-path error: 
     1. File path does not exist.
     2. The file extension does not match jpg/jpeg/png for images or wav/mp3 for audio.
 
@@ -17,8 +17,8 @@
      `ERROR: for reaction[Change state] of Interaction Box: " + title + ", you must fill the blank before running it. If you don't need this interaction box, please delete it.`
 
 * Semantic error:
-1. Type checking: For example, "Error: x and y of the position[x,y] must be defined as numbers".
-2. Scope checking: It will report an error if an interaction references ID of a nonexistent object, state, or scenes.
+   1. Type checking: For example, "Error: x and y of the position[x,y] must be defined as numbers".
+   2. Scope checking: It will report an error if an interaction references ID of a nonexistent object, state, or scenes.
              
 
 ### The General Order of Code Generation
