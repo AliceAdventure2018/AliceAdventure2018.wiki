@@ -56,18 +56,18 @@ When setting a new value to the state, the manager will also emit a state change
 ## Reaction System
 The reaction system provides reaction APIs to build interactions. It contains x different reaction APIs that cover most basic logic in the adventure game.
 
-1)set state
-2)go to scene
-3)add into inventory
-4)remove object
-5)show object
-6)hide object
-7)show dialog
-8)play sound
-9)stop sound
-10)show inventory
-11)hide inventory
-12)move object to scene
-13)Move object to position
-14)make object clickable
-15)make object draggable
+1. set state
+2. go to scene
+3. add into inventory
+4. remove object
+5. show object
+6. hide object
+7. show dialog
+8. play sound
+9. stop sound
+10. show inventory
+11. hide inventory
+12. move object to scene
+13. move object to position
+14. make object clickable
+15. make object draggable
