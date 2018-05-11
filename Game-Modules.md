@@ -3,7 +3,7 @@ Scene manager is a module to handle all scene transitions in the game, which mea
 
 The scene manager has a parent container which contains all the scene containers in the game. The property, current scene, stores the reference of a scene, and it will be always visible.
 
-Whenever a scene transition is requested, the scene manager will update the current scene and make other scenes invisible and also send a scene transition event to the event system.
+To transit the scene, user can use reaction `transit to scene S`. Whenever a scene transition is requested, the scene manager will update the current scene and make other scenes invisible and also send a scene transition event to the event system.
 
 ## Inventory
 Inventory is an important component in typical point & click adventure games. It is a space where players can collect, store, and use objects through different scenes. In the game, players can click and drag items in the inventory and they can click the up and down buttons or scroll the mouse wheel to turn pages.
